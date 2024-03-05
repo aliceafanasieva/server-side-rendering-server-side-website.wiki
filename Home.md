@@ -1,6 +1,6 @@
 Welcome to the server-side-rendering-server-side-website wiki!
 
-Hier vindt je hoe het proces is verlopen ⬇️
+_Hieronder vindt je hoe het proces is verlopen_  👇🏻 
 
 [1. Analyseren 💭]() 
  
